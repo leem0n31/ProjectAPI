@@ -1,0 +1,13 @@
+﻿using DataAccess.Models;
+
+namespace BusinessLogic.Interfaces
+{
+    public interface IGroupMembershipService
+    {
+        Task<List<ЧленствоВгруппах>> GetAll();
+        Task<ЧленствоВгруппах> GetById(int id);
+        Task Create(ЧленствоВгруппах model);
+        Task Update(ЧленствоВгруппах model);
+        Task Delete(int id);
+    }
+}

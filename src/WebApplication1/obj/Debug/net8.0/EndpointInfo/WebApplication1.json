@@ -1,0 +1,1767 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "WebApplication1",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/Absence": {
+      "get": {
+        "tags": [
+          "Absence"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Absence"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Absence"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пропуски"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Absence"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Absence/{id}": {
+      "get": {
+        "tags": [
+          "Absence"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DutyDebt": {
+      "get": {
+        "tags": [
+          "DutyDebt"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "DutyDebt"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DutyDebt"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ДолгиПоДежурствам"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DutyDebt"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DutyDebt/{id}": {
+      "get": {
+        "tags": [
+          "DutyDebt"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DutySchedule": {
+      "get": {
+        "tags": [
+          "DutySchedule"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "DutySchedule"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "DutySchedule"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/РасписаниеДежурств"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "DutySchedule"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/DutySchedule/{id}": {
+      "get": {
+        "tags": [
+          "DutySchedule"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GroupMembership": {
+      "get": {
+        "tags": [
+          "GroupMembership"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "GroupMembership"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "GroupMembership"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЧленствоВгруппах"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "GroupMembership"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/GroupMembership/{id}": {
+      "get": {
+        "tags": [
+          "GroupMembership"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Notification": {
+      "get": {
+        "tags": [
+          "Notification"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Notification"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Notification"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Уведомления"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Notification"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Notification/{id}": {
+      "get": {
+        "tags": [
+          "Notification"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ReplacementRequest": {
+      "get": {
+        "tags": [
+          "ReplacementRequest"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "ReplacementRequest"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "ReplacementRequest"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/ЗапросыНаЗамену"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "ReplacementRequest"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/ReplacementRequest/{id}": {
+      "get": {
+        "tags": [
+          "ReplacementRequest"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Role": {
+      "get": {
+        "tags": [
+          "Role"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Role"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Роли"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Role"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/Role/{id}": {
+      "get": {
+        "tags": [
+          "Role"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/RoleAssignment": {
+      "get": {
+        "tags": [
+          "RoleAssignment"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "RoleAssignment"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "RoleAssignment"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/НазначенияРолей"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "RoleAssignment"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/RoleAssignment/{id}": {
+      "get": {
+        "tags": [
+          "RoleAssignment"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/StudyGroup": {
+      "get": {
+        "tags": [
+          "StudyGroup"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "StudyGroup"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "StudyGroup"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/УчебныеГруппы"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "StudyGroup"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/StudyGroup/{id}": {
+      "get": {
+        "tags": [
+          "StudyGroup"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/User": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "User"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "User"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/Пользователи"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "User"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/api/User/{id}": {
+      "get": {
+        "tags": [
+          "User"
+        ],
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "format": "int32"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/WeatherForecast": {
+      "get": {
+        "tags": [
+          "WeatherForecast"
+        ],
+        "operationId": "GetWeatherForecast",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/WeatherForecast"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "WeatherForecast": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "temperatureC": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "temperatureF": {
+            "type": "integer",
+            "format": "int32",
+            "readOnly": true
+          },
+          "summary": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ДолгиПоДежурствам": {
+        "type": "object",
+        "properties": {
+          "idДолга": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПропущенногоДежурства": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "статус": {
+            "type": "string",
+            "nullable": true
+          },
+          "новаяДата": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "idОтработочногоДежурства": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "датаЗакрытия": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idОтработочногоДежурстваNavigation": {
+            "$ref": "#/components/schemas/РасписаниеДежурств"
+          },
+          "idПользователяNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "idПропущенногоДежурстваNavigation": {
+            "$ref": "#/components/schemas/РасписаниеДежурств"
+          }
+        },
+        "additionalProperties": false
+      },
+      "ЗапросыНаЗамену": {
+        "type": "object",
+        "properties": {
+          "idЗапроса": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idЗапрашивающего": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idЗаменяющего": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idДежурства": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "новаяДата": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "статус": {
+            "type": "string",
+            "nullable": true
+          },
+          "комментарийЗапроса": {
+            "type": "string",
+            "nullable": true
+          },
+          "комментарийОтвета": {
+            "type": "string",
+            "nullable": true
+          },
+          "одобрил": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "датаОбновления": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idДежурстваNavigation": {
+            "$ref": "#/components/schemas/РасписаниеДежурств"
+          },
+          "idЗаменяющегоNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "idЗапрашивающегоNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "одобрилNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      },
+      "НазначенияРолей": {
+        "type": "object",
+        "properties": {
+          "idНазначения": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idРоли": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаНазначения": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "назначил": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idПользователяNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "idРолиNavigation": {
+            "$ref": "#/components/schemas/Роли"
+          },
+          "назначилNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Пользователи": {
+        "type": "object",
+        "properties": {
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "логин": {
+            "type": "string",
+            "nullable": true
+          },
+          "пароль": {
+            "type": "string",
+            "nullable": true
+          },
+          "email": {
+            "type": "string",
+            "nullable": true
+          },
+          "имя": {
+            "type": "string",
+            "nullable": true
+          },
+          "фамилия": {
+            "type": "string",
+            "nullable": true
+          },
+          "телефон": {
+            "type": "string",
+            "nullable": true
+          },
+          "активен": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "датаОбновления": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "долгиПоДежурствамs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ДолгиПоДежурствам"
+            },
+            "nullable": true
+          },
+          "запросыНаЗаменуIdЗаменяющегоNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЗапросыНаЗамену"
+            },
+            "nullable": true
+          },
+          "запросыНаЗаменуIdЗапрашивающегоNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЗапросыНаЗамену"
+            },
+            "nullable": true
+          },
+          "запросыНаЗаменуОдобрилNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЗапросыНаЗамену"
+            },
+            "nullable": true
+          },
+          "назначенияРолейIdПользователяNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/НазначенияРолей"
+            },
+            "nullable": true
+          },
+          "назначенияРолейНазначилNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/НазначенияРолей"
+            },
+            "nullable": true
+          },
+          "пропускиIdПользователяNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Пропуски"
+            },
+            "nullable": true
+          },
+          "пропускиОтметилNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Пропуски"
+            },
+            "nullable": true
+          },
+          "расписаниеДежурствIdДежурногоNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/РасписаниеДежурств"
+            },
+            "nullable": true
+          },
+          "расписаниеДежурствСоздалNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/РасписаниеДежурств"
+            },
+            "nullable": true
+          },
+          "уведомленияs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Уведомления"
+            },
+            "nullable": true
+          },
+          "членствоВгруппахs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЧленствоВгруппах"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Пропуски": {
+        "type": "object",
+        "properties": {
+          "idПропуска": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idГруппы": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаПропуска": {
+            "type": "string",
+            "format": "date"
+          },
+          "причина": {
+            "type": "string",
+            "nullable": true
+          },
+          "описание": {
+            "type": "string",
+            "nullable": true
+          },
+          "уважительная": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "отметил": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idГруппыNavigation": {
+            "$ref": "#/components/schemas/УчебныеГруппы"
+          },
+          "idПользователяNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "отметилNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      },
+      "РасписаниеДежурств": {
+        "type": "object",
+        "properties": {
+          "idРасписания": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idГруппы": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаДежурства": {
+            "type": "string",
+            "format": "date"
+          },
+          "idДежурного": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "статус": {
+            "type": "string",
+            "nullable": true
+          },
+          "создал": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "датаОбновления": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idГруппыNavigation": {
+            "$ref": "#/components/schemas/УчебныеГруппы"
+          },
+          "idДежурногоNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          },
+          "долгиПоДежурствамIdОтработочногоДежурстваNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ДолгиПоДежурствам"
+            },
+            "nullable": true
+          },
+          "долгиПоДежурствамIdПропущенногоДежурстваNavigations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ДолгиПоДежурствам"
+            },
+            "nullable": true
+          },
+          "запросыНаЗаменуs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЗапросыНаЗамену"
+            },
+            "nullable": true
+          },
+          "создалNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      },
+      "Роли": {
+        "type": "object",
+        "properties": {
+          "idРоли": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "названиеРоли": {
+            "type": "string",
+            "nullable": true
+          },
+          "описание": {
+            "type": "string",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "назначенияРолейs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/НазначенияРолей"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "Уведомления": {
+        "type": "object",
+        "properties": {
+          "idУведомления": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "типУведомления": {
+            "type": "string",
+            "nullable": true
+          },
+          "заголовок": {
+            "type": "string",
+            "nullable": true
+          },
+          "сообщение": {
+            "type": "string",
+            "nullable": true
+          },
+          "прочитано": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "датаОтправки": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "idПользователяNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      },
+      "УчебныеГруппы": {
+        "type": "object",
+        "properties": {
+          "idГруппы": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "названиеГруппы": {
+            "type": "string",
+            "nullable": true
+          },
+          "курс": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "факультет": {
+            "type": "string",
+            "nullable": true
+          },
+          "датаСоздания": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "пропускиs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Пропуски"
+            },
+            "nullable": true
+          },
+          "расписаниеДежурствs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/РасписаниеДежурств"
+            },
+            "nullable": true
+          },
+          "членствоВгруппахs": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ЧленствоВгруппах"
+            },
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "ЧленствоВгруппах": {
+        "type": "object",
+        "properties": {
+          "idЧленства": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idПользователя": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "idГруппы": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "датаВступления": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "активен": {
+            "type": "boolean",
+            "nullable": true
+          },
+          "idГруппыNavigation": {
+            "$ref": "#/components/schemas/УчебныеГруппы"
+          },
+          "idПользователяNavigation": {
+            "$ref": "#/components/schemas/Пользователи"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
